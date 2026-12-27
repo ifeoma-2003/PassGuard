@@ -16,7 +16,7 @@ def check_digit(pw):
     return any(char.isdigit() for char in pw)
 
 def check_symbol(pw):
-    return any(not char.isalnum() for char in pw)
+    return any(not char.isalnum() and not char.isspace() for char in pw)
 
 password =getpass.getpass("Enter a password: ")
 password_length =len(password)
@@ -24,7 +24,7 @@ length_score = check_length(password)
 
 print("Password length:", password_length)
 if password_length >= 12:
-    print("Lenth requirement met!")
+    print("Length requirement met!")
 else:
     print("Password is too short. Use at least 12 characters.")
 

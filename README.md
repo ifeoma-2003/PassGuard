@@ -13,24 +13,36 @@
 - Git
 - GitHub
 - Visual Studio Code
-## Installation and Usuage
+## Installation and Usage
 
-### Prerequisities
+### Prerequisites
 
-- Python 3 installed on my computer.
-- Git installed on my computer.
+- Python 3 installed.
+- Git installed.
 
 ### Setup
 
 1. Clone the repository.
 2. Navigate into the PassGuard project folder.
-3. Run the python program using the command below.
+3. Create a virtual environment.
+4. Activate the virtual environment.
+5. Run the python program using the command below.
 
 ```
 python passguard.py
 ```
-4. When the program displays `Enter a password:`, type a sample password.
-5. Review the password strength score and recommendations.
+6. When the program displays `Enter a password:`, type a sample password.
+7. Review the password strength score and recommendations.
+
+Other Commands Used Are:
+```
+python -m venv venv
+```
+
+For Windows:
+```
+venv\Scripts\activate
+```
 
 ## Ethical Note 
 
