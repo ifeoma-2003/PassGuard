@@ -36,6 +36,8 @@ python passguard.py
 
 PassGuard is an educational project developed to demonstrate basic password security concepts.
 
+- Scanning or attacking systems you do not own or have explicit permission to test is illegal.
+- PassGuard runs locally on your own machine and does not connect to external systems.
 - Only use sample passwords for testing.
-- Do not enter real or sensitive passwords.
+- Never enter real or sensitive passwords.
 - Passwords are not stored or transmitted by the program.

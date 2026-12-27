@@ -1,22 +1,48 @@
-print("Hello, World!")
 import getpass
+
+def check_length(pw):
+    if len(pw) >= 12:
+        return 1
+    else:
+        return 0
+
+def check_lowercase(pw):
+    return any(char.islower() for char in pw)
+
+def check_uppercase(pw):
+    return any(char.isupper() for char in pw)
+
+def check_digit(pw):
+    return any(char.isdigit() for char in pw)
+
+def check_symbol(pw):
+    return any(not char.isalnum() for char in pw)
+
 password =getpass.getpass("Enter a password: ")
 password_length =len(password)
+length_score = check_length(password)
+
 print("Password length:", password_length)
 if password_length >= 12:
     print("Lenth requirement met!")
 else:
     print("Password is too short. Use at least 12 characters.")
-has_lowercase = any(char.islower() for char in password)
+
+has_lowercase = check_lowercase(password)
 print("Contains lowercase letters:", has_lowercase)
-has_uppercase = any(char.isupper() for char in password)
+
+has_uppercase = check_uppercase(password)
 print("Contains uppercase letters:", has_uppercase)
-has_number = any(char.isdigit() for char in password)
+
+has_number = check_digit(password)
 print("Contains digit:", has_number)
-has_special = any(not char.isalnum() for char in password)
+
+has_special = check_symbol(password)
 print("Contains special:", has_special)
+
 score = 0
-if password_length >= 12:
+
+if length_score: 
     score += 1
 if has_lowercase:
     score += 1
