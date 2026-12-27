@@ -1,24 +1,67 @@
 # PassGuard
+
+A Python based password strength checker that evaluates password composition and provides
+recommendations for creating stronger passwords.
+
+PassGuard is a beginner level cybersecurity project developed to demonstrate fundamental
+password security concepts through Python programming. It evaluates passwords based on 
+length and character diversity, assigns a strength score, and provides practical recommendations
+for improving password strength.
+
+## Project Objective
+
+The objective of PassGuard is to demonstrate how basic password strength assessment works 
+using Python.
+The project explores how password length, character variety and password composition contribute to password strength. It also demonstrates the use of Python functions, conditional statement, string methods and secure input handling.
+
 ## Features
-- Evaluates password length.
-- Detects lowercase and uppercase letters.
-- Checks for numeric digits.
-- Identifies special characters.
-- Calculates a password strength score out of 5.
-- Classifies passwords as Weak, Medium, or Strong.
-- Provides recommendations for improving password strength.
+
+PassGuard includes the following features:
+
+- Evaluates password length: Checks whether a password contains at least 12 characters.
+
+- Detects lowercase and uppercase letters: Identifies lowercase letters (a-z).
+
+- Uppercase detection: Identifies uppercase letters (A-Z).
+
+- Checks for numeric digits: Checks for numerical digit (0-9).
+
+- Identifies special characters: Identifies special characters such as (@,!,#,$)
+
+- Calculates a password strength score out of 5: Assigns a score based on five password requirements.
+
+- Strength Classification: Classifies passwords as Weak, Medium, or Strong.
+
+- Improvement recommendations: Provides recommendations for improving password strength based on missing password requirement.
+
 - Hides password input using Python's `getpass` module.
+
 ## Technologies Used
-- Python 3
-- Git
-- GitHub
-- Visual Studio Code
+
+- Python 3: Main programming language.
+- getpass: Handles hidden password input.
+- Git: Version Control.
+- GitHub: Source code hosting and project documentation.
+- Visual Studio Code: Development environment.
+
+## Password Scoring System
+
+PassGuard uses a scoring system with a maximum score of five points
+```
+| Score | Classification |
+|-------|----------------|
+| 0-2   | Weak           |
+| 3-4   | Medium         |
+| 5     | Strong         |
+```
+
 ## Installation and Usage
 
 ### Prerequisites
 
 - Python 3 installed.
 - Git installed.
+- A code editor such as visual studio code.
 
 ### Setup
 
